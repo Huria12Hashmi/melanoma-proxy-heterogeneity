@@ -134,7 +134,7 @@ This serves as tangible evidence of practical bioinformatics software competence
 ```
 Horiya. (2026). Discordance between sun-damage proxies and cellular 
 heterogeneity of immune genes in melanoma (Version 1.0) 
-[Computational research project]. https://github.com/<Huria12Hashmi/melanoma-proxy-heterogeneity
+[Computational research project]. https://github.com/Huria12Hashmi/melanoma-proxy-heterogeneity
 ```
 
 ---
