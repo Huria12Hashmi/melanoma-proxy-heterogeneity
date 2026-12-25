@@ -1,7 +1,6 @@
 # Discordance Between Sun-Damage Proxies and Cellular Heterogeneity of Immune Genes in Melanoma
 
-**Independent undergraduate computational research project**  
-Final-year Biotechnology · Open-data analysis · No wet lab
+Independent undergraduate project. Quantifies limited agreement between genomic and anatomic proxies for chronic sun damage in TCGA melanoma (κ=0.197). Shows that apparent immune-gene × subtype interactions are sensitive to expression scale and do not survive correction. Single-cell pilot (Tirosh) illustrates inter-patient variation in MHC-I genes. No biomarker claimed. Fully reproducible.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -133,9 +132,9 @@ This serves as tangible evidence of practical bioinformatics software competence
 ## Citation
 
 ```
-Huriya. (2025). Discordance between sun-damage proxies and cellular 
+Horiya. (2025). Discordance between sun-damage proxies and cellular 
 heterogeneity of immune genes in melanoma (Version 1.0) 
-[Computational research project]. https://github.com/<your-username>/melanoma-proxy-heterogeneity
+[Computational research project]. https://github.com/<Huria12Hashmi/melanoma-proxy-heterogeneity
 ```
 
 ---
