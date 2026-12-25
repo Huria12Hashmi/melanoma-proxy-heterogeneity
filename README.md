@@ -132,7 +132,7 @@ This serves as tangible evidence of practical bioinformatics software competence
 ## Citation
 
 ```
-Horiya. (2025). Discordance between sun-damage proxies and cellular 
+Horiya. (2026). Discordance between sun-damage proxies and cellular 
 heterogeneity of immune genes in melanoma (Version 1.0) 
 [Computational research project]. https://github.com/<Huria12Hashmi/melanoma-proxy-heterogeneity
 ```
@@ -147,7 +147,6 @@ MIT License – see [LICENSE](LICENSE).
 
 ## Contact
 
-- **Student:** Huriya  
-- **Institution:** [Your University, Interior Sindh, Pakistan]  
-- **Supervisor:** [Name]  
-- **Date:** December 2025
+- **Student:** Horiya Raheel
+- **Institution:** Begum Nusrat Bhutto Women University Sukkur
+- **Date:** December 2026
