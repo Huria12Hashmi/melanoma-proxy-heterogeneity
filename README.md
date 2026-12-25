@@ -78,7 +78,7 @@ melanoma-proxy-heterogeneity/
 ## How to Reproduce
 
 ```bash
-git clone https://github.com/<your-username>/melanoma-proxy-heterogeneity.git
+git clone https://github.com/Huria12Hashmi/melanoma-proxy-heterogeneity.git
 cd melanoma-proxy-heterogeneity
 
 python -m venv .venv
@@ -116,7 +116,7 @@ All Cox models and variable construction were first performed in **jamovi** (see
 
 ---
 
-## Jamovi Skills Evidence
+## WorkFlow
 
 The project includes a documented jamovi workflow demonstrating:
 
